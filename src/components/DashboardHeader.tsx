@@ -9,7 +9,7 @@ export const DashboardHeader = () => {
               <img 
                 src="/logo.svg" 
                 alt="Carbon Data" 
-                className="h-12 w-auto"
+                className="h-8 w-auto"
               />
             </div>
             <div>
