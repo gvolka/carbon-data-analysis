@@ -1,14 +1,16 @@
 
-import { Building2 } from 'lucide-react';
-
 export const DashboardHeader = () => {
   return (
-    <header className="bg-white shadow-sm border-b">
+    <header className="bg-white shadow-sm border-b sticky top-0 z-50">
       <div className="container mx-auto px-6 py-6">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-4">
-            <div className="bg-green-100 p-3 rounded-lg">
-              <Building2 className="h-8 w-8 text-green-600" />
+            <div className="bg-white p-3 rounded-lg">
+              <img 
+                src="/logo.svg" 
+                alt="Carbon Data" 
+                className="h-8 w-auto"
+              />
             </div>
             <div>
               <h1 className="text-3xl font-bold text-gray-900">
