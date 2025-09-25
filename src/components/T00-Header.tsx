@@ -10,7 +10,7 @@ export const DashboardHeader = () => {
 							<img src="/logo.svg" alt="Carbon Data" className="h-12 w-auto" />
 						</div>
 						<div>
-							<h1 className="text-3xl font-bold text-gray-900">Sustainability Performance Dashboard11111</h1>
+							<h1 className="text-3xl font-bold text-gray-900">Sustainability Performance Dashboard</h1>
 							<p className="text-gray-600 mt-1">Track environmental KPIs across all architectural projects</p>
 						</div>
 					</div>
