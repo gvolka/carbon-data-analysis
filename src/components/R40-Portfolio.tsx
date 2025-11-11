@@ -25,11 +25,12 @@ export const Portfolio = ({
 }: PortfolioProps) => {
   // Format numbers with commas
   const formatNumber = (num: number) => {
+    if (num == null || isNaN(num as number)) return "";
     return num.toLocaleString();
   };
 
   const currrentStageProject = (project) =>
-    project["RIBA Stage"][project["Current RIBA Stage"]];
+    project["RIBA Stage"][project["View RIBA Stage"]];
 
   return (
     <Card className="shadow-inner rounded-tl-[40px] rounded-tr-[40px] rounded-bl-none rounded-br-none pb-20">
