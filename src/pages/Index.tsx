@@ -160,7 +160,7 @@ const Index = () => {
             <Card className="p-0 w-[calc(100%+160px)] -ml-[85px] -mr-[80px] bg-pink-300 rounded-tl-none rounded-tr-none rounded-bl-[120px] rounded-br-[120px]">
               <div className="px-24 py-4 flex justify-between text-center items-center">
                 <h1 className="text-white text-2xl font-bold">
-                  Sustainability Dashboard
+                  Environmental Performance Dashboard
                 </h1>
                 <p className=" text-rose-100 text-lg">
                   Environmental KPIs across all projects
